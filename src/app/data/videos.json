@@ -530,5 +530,21 @@
     "youtubeUrl": "https://www.youtube.com/shorts/rZgk1Ha3D50",
     "links": [],
     "publishedAt": "2026-10-18"
+  },
+  "zboVwE4OgXc": {
+    "title": "Consistent Hashing Explained: Hash Rings and Virtual Nodes",
+    "format": "short",
+    "description": "Consistent hashing minimizes data redistribution when servers are added or removed. Learn how hash rings and virtual nodes work in this Tamil/Tanglish introduction to distributed caching, CDNs, and distributed systems.",
+    "youtubeUrl": "https://www.youtube.com/shorts/zboVwE4OgXc",
+    "links": [],
+    "publishedAt": "2026-10-25"
+  },
+  "l0OIskBWTnU": {
+    "title": "Feature Flags and Safer Releases — Be a Better Engineer E3",
+    "format": "short",
+    "description": "Feature flags enable gradual, monitored releases and let teams disable a feature without a full rollback. Learn percentage- and ring-based rollouts, caching delays, and why tested fallback paths and backward compatibility matter when data changes persist.",
+    "youtubeUrl": "https://www.youtube.com/shorts/l0OIskBWTnU",
+    "links": [],
+    "publishedAt": "2026-11-26"
   }
 }

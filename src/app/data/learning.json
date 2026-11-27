@@ -68,7 +68,7 @@
         "slug": "system-design",
         "name": "System Design",
         "blurb": "Architecture trade-offs and how large-scale systems are built.",
-        "videos": ["Sa2xsyIDMBw", "QxDnEX2ZTak", "sQnpUqcrkwI", "g8cxS1cxmTU", "9VHal50DmF4", "FVaEucY1xL8", "BM-sHVWsvwA", "rZgk1Ha3D50", "8yDz0xAfXSI", "vv0y3tKqOrQ"]
+        "videos": ["Sa2xsyIDMBw", "QxDnEX2ZTak", "sQnpUqcrkwI", "g8cxS1cxmTU", "9VHal50DmF4", "FVaEucY1xL8", "BM-sHVWsvwA", "rZgk1Ha3D50", "zboVwE4OgXc", "8yDz0xAfXSI", "vv0y3tKqOrQ"]
       },
       {
         "id": "Artificial Intelligence",
@@ -82,7 +82,7 @@
         "slug": "developer-tooling",
         "name": "Developer Tooling",
         "blurb": "Build pipelines, version control, and workflow essentials.",
-        "videos": ["MD0ktIwhK4Y", "5-50iaK3uHE", "T7I_Yz8q3sc", "Bn0QpSxWW2E", "ugXtnH0FKiE", "fFfWCpImsM0", "LHYaheGSraM", "Ze83FAfMMLQ"]
+        "videos": ["MD0ktIwhK4Y", "5-50iaK3uHE", "T7I_Yz8q3sc", "Bn0QpSxWW2E", "ugXtnH0FKiE", "fFfWCpImsM0", "LHYaheGSraM", "Ze83FAfMMLQ", "l0OIskBWTnU"]
       },
 
       {
